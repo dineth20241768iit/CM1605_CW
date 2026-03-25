@@ -4,28 +4,106 @@
     <meta charset="UTF-8">
     <title>CarePointMedical</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/global.css">
-
-    <!--Navigation-->
-    <nav class="navbar">
-        <div class="navbar-container">
-            <div class="navbar-logo">
-                <img src="assets/logo.png" alt="CarePoint-Logo">
-                <span>CarePoint</span>
-            </div>
-            <ul class ="nav_links">
-                <li><a href="index.html" class="avtive">Home</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href ="doctors.html"> Doctors</a><li>
-
-
-
-
 </head>
 <body>
-<!--header section-->
-<p>CarePoint Medical</p>
-<p></p>
+    <!--Navigation-->
+    <nav class="navbar">
+        <div class="navbar_strip">
+            <div class="navbar_logo">
+                <img src="assets/logo.png" alt="CarePoint-Logo">
+                <span>CarePoint Medical</span>
+            </div>
+            <ul class ="nav_links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href ="doctors.html"> Doctors</a></li>
+                <li><a href="booking.html">Book appointments</a></li>
+            </ul>
+        </div>
+    </nav>
 
+    <!-- Hero section-->
+    <section class="Hero_area">
+        <div class="Hero_content">
+            <h1>Welcome to CarePoint Medical</h1>
+            <p>your one-stop online platform for booking,exploring and experiencing state of the art medical services and connecting with thousands of highly skilled healthcare professionals.</p>
+            <p>Get started by booking your next visit or exploring our range of services.</p>
+            <div class="Hero_buttons">
+                <a href="booking.html" class="button_1">Book Appointment</a>
+                <a href="services.html" class="button_2">View services</a>
+            </div>
+        </div>
+    </section>
+
+    <!--Specialties section-->
+    <section class="Specialties_area">
+        <h2>Our Specialties</h2>
+        <div class="Specialties_content">
+            <div class="Specialties_card">
+                <h3>General practice</h3>
+                <p>30 Doctors</p>
+            </div>
+            <div class="Specialties_card">
+                <h3>Pediatrics</h3>
+                <p>23 Doctors</p>
+            </div>
+            <div class="Specialties_card">
+                <h3>Dermatology</h3>
+                <p>12 Doctors</p>
+            </div>
+            <div class="Specialties_card">
+                <h3>Cardiology</h3>
+                <p>7 Doctors</p>
+            </div>
+        </div>
+        <a href="services.html" class="button_2">View all services</a>
+    </section>
+    <!--list of doctors-->
+    <section class="featured_doctors">
+        <h3>Featured Doctors</h3>
+        <div class="doctors_area">
+            <div class="doctors_card">
+                <img src="assets/doctor1.jpg" alt="Dr.Amal Wijethunge">
+                <h3>Dr.Amal Wijethunge</h3>
+                <p class="speciality">General Practitioner</p>
+                <p class="rating">4.9</p>
+                <a href="booking.html" class="button_1">Book</a>
+            </div>
+            <div class="doctors_card">
+                <img src="assets/doctor2.jpg" alt="Dr.Kumara Jayasinghe">
+                <h3>Dr.Kumara Jayasinghe</h3>
+                <p class="speciality">General Practitioner</p>
+                <p class="rating">4.9</p>
+                <a href="booking.html" class="button_1">Book</a>
+            </div>
+            <div class="doctors_card">
+                <img src="assets/doctor3.jpg" alt="Dr.thilini perera">
+                <h3>Dr.Thilini perera</h3>
+                <p class="speciality">General Practitioner</p>
+                <p class="rating">4.9</p>
+                <a href="booking.html" class="button_1">Book</a>
+            </div>
+            <div class="doctors_card">
+                <img src="assets/doctor4.jpg" alt="Dr.Onela Sinead">
+                <h3>Dr.Onela Sinead</h3>
+                <p class="speciality">General Practitioner</p>
+                <p class="rating">4.9</p>
+                <a href="booking.html" class="button_1">Book</a>
+            </div>
+        </div>
+        <div class="featured_buttons">
+            <a href="doctors.html" class="button_1">See all Doctors</a>
+            <a href="services.html" class="button_2">See all Services</a>
+        </div>
+    </section>
+    <!--footer-->
+    <footer>
+        <p>Contact us: supportemailexmaple@Carepoint.lk | (+94)775182593</p>
+        <a href="#">privacy policy</a>
+    </footer>
 </body>
 </html>

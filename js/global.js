@@ -1,0 +1,1 @@
+console.log("Hello this is the the global js page")
