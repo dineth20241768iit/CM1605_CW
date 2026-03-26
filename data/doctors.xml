@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doctors>
+    <doctor>
+        <id>dr_amal</id>
+        <name>Dr. Amal Wijethunge</name>
+        <specialty>General Practitioner</specialty>
+        <image>assets/doctor1.jpg</image>
+        <rating>4.9</rating>
+        <available>Monday, Wednesday, Friday</available>
+    </doctor>
+    <doctor>
+        <id>dr_kumara</id>
+        <name>Dr. Kumara Jayasinghe</name>
+        <specialty>Pediatrician</specialty>
+        <image>assets/doctor2.jpg</image>
+        <rating>4.8</rating>
+        <available>Tuesday, Thursday, Saturday</available>
+    </doctor>
+    <doctor>
+        <id>dr_thilini</id>
+        <name>Dr. Thilini Perera</name>
+        <specialty>Dermatologist</specialty>
+        <image>assets/doctor3.jpg</image>
+        <rating>4.7</rating>
+        <available>Monday, Tuesday, Thursday</available>
+    </doctor>
+    <doctor>
+        <id>dr_onela</id>
+        <name>Dr. Onela Sinead</name>
+        <specialty>Cardiologist</specialty>
+        <image>assets/doctor4.jpg</image>
+        <rating>4.6</rating>
+        <available>Wednesday, Friday</available>
+    </doctor>
+</doctors>

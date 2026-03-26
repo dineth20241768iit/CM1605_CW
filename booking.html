@@ -2,9 +2,130 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>CarePoint</title>
+    <title>Online service booking - CarePoint Medical </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/booking.css">
 </head>
 <body>
-<p>Hi this is the booking page</p>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="navbar_strip">
+            <div class="navbar_logo">
+                <img src="assets/logo.png" alt="CarePoint Logo">
+                <span>CarePoint</span>
+            </div>
+            <ul class="nav_links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="booking.html" class="active">Book Appointment</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page_header">
+        <h1>Book an Appointment</h1>
+        <p>Fill in the form below and we will confirm your appointment shortly.</p>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="form_section">
+        <form class="booking_form" id="bookingForm">
+
+            <!-- Field 1: Full name — text input -->
+            <div class="form_group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                <span class="error_msg" id="nameError"></span>
+            </div>
+
+            <!-- Field 2: Email — email input -->
+            <div class="form_group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+                <span class="error_msg" id="emailError"></span>
+            </div>
+
+            <!-- Field 3: Phone — text input -->
+            <div class="form_group">
+                <label for="phone">Phone Number *</label>
+                <input type="text" id="phone" name="phone" placeholder="e.g. 0771234567">
+                <span class="error_msg" id="phoneError"></span>
+            </div>
+
+            <!-- Field 4: Select doctor — select/dropdown -->
+            <div class="form_group">
+                <label for="doctor">Select Doctor</label>
+                <select id="doctor" name="doctor" onchange="loadTimeSlots()">
+                    <option value="">-- Choose a doctor --</option>
+                    <option value="dr_amal">Dr. Amal Wijethunge</option>
+                    <option value="dr_kumara">Dr. Kumara Jayasinghe</option>
+                    <option value="dr_thilini">Dr. Thilini Perera</option>
+                    <option value="dr_onela">Dr. Onela Sinead</option>
+                </select>
+            </div>
+
+            <!-- Field 5: Time slots — radio buttons loaded by JS -->
+            <div class="form_group">
+                <label>Available Time Slots</label>
+                <div class="timeslots_area" id="timeslotsArea">
+                    <p class="slot_placeholder">Please select a doctor first.</p>
+                </div>
+            </div>
+
+            <!-- Field 6: Date — date input -->
+            <div class="form_group">
+                <label for="apptDate">Appointment Date</label>
+                <input type="date" id="apptDate" name="apptDate">
+            </div>
+
+            <!-- Field 7: Reason — textarea -->
+            <div class="form_group">
+                <label for="reason">Reason for Visit</label>
+                <textarea id="reason" name="reason" rows="4"
+                placeholder="Briefly describe your symptoms or reason for visiting"></textarea>
+            </div>
+
+            <!-- Field 8: Gender — radio buttons -->
+            <div class="form_group">
+                <label>Gender</label>
+                <div class="radio_group">
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                </div>
+            </div>
+
+            <!-- Field 9: Consent — checkbox -->
+            <div class="form_group">
+                <label class="checkbox_label">
+                    <input type="checkbox" id="consent" name="consent">
+                    I agree to the terms and conditions
+                </label>
+            </div>
+
+            <!-- Success/error message -->
+            <div class="form_message" id="formMessage"></div>
+
+            <!-- Submit button -->
+            <button type="button" class="button_1" onclick="validateForm()">Submit Booking</button>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Contact us: support@carepoint.lk | (+94)775182593</p>
+        <a href="#">Privacy Policy</a>
+    </footer>
+
+    <script src="./js/timeslots.js"></script>
+    <script src="./js/validation.js"></script>
 </body>
 </html>

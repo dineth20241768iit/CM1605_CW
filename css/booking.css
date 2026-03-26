@@ -1,0 +1,106 @@
+/* =====================
+   BOOKING PAGE SPECIFIC
+   ===================== */
+
+.form_section {
+    padding: 60px 30px;
+    display: flex;
+    justify-content: center;
+    background-color: #f8f9ff;
+}
+
+.booking_form {
+    background-color: #ffffff;
+    border: 1px solid #e0e7ff;
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form_group {
+    margin-bottom: 22px;
+}
+
+.form_group label {
+    display: block;
+    font-size: 15px;
+    color: #1a3c6e;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.form_group input[type="text"],
+.form_group input[type="email"],
+.form_group input[type="date"],
+.form_group select,
+.form_group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #c5d3f0;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'PT Serif', serif;
+    color: #2d2d2d;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form_group input:focus,
+.form_group select:focus,
+.form_group textarea:focus {
+    border-color: #1a3c6e;
+}
+
+.radio_group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio_group label {
+    font-weight: 400;
+    font-size: 15px;
+    color: #2d2d2d;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.checkbox_label {
+    font-weight: 400;
+    font-size: 15px;
+    color: #2d2d2d;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.error_msg {
+    color: #cc0000;
+    font-size: 13px;
+    margin-top: 4px;
+    display: block;
+}
+
+.form_message {
+    font-size: 15px;
+    margin-bottom: 16px;
+    font-weight: 700;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.timeslots_area {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+}
+
+.slot_placeholder {
+    font-size: 14px;
+    color: #888888;
+}

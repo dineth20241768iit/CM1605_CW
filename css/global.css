@@ -297,3 +297,117 @@ footer a {
 footer a:hover {
     color: #ffffff;
 }
+/* =====================
+   PAGE HEADER
+   ===================== */
+.page_header {
+    background-color: #ffffff;
+    padding: 60px 30px;
+    text-align: center;
+    border-bottom: 1px solid #e0e7ff;
+}
+
+.page_header h1 {
+    font-size: 36px;
+    color: #1a3c6e;
+    margin-bottom: 12px;
+}
+
+.page_header p {
+    font-size: 16px;
+    color: #555555;
+}
+
+/* =====================
+   SERVICES PAGE
+   ===================== */
+.services_section {
+    padding: 60px 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.filter_buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.filter_btn {
+    padding: 9px 22px;
+    border-radius: 25px;
+    border: 1.5px solid #1a3c6e;
+    background-color: transparent;
+    color: #1a3c6e;
+    font-size: 14px;
+    font-family: 'PT Serif', serif;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.filter_btn:hover {
+    background-color: #1a3c6e;
+    color: #ffffff;
+}
+
+.active_filter {
+    background-color: #1a3c6e;
+    color: #ffffff;
+}
+
+.services_grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.service_card {
+    background-color: #ffffff;
+    border: 1px solid #e0e7ff;
+    border-radius: 12px;
+    padding: 28px 24px;
+    width: 260px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(26, 60, 110, 0.1);
+}
+
+.service_card h3 {
+    font-size: 16px;
+    color: #1a3c6e;
+    margin-bottom: 10px;
+}
+
+.service_card p {
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+/* =====================
+   DOCTORS PAGE
+   ===================== */
+.doctors_section {
+    padding: 60px 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.doctors_grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+.doctors_card .available {
+    font-size: 13px;
+    color: #555555;
+    margin-bottom: 6px;
+}

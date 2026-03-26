@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Services - CarePoint Medical</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services gallery - CarePoint Medical</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
@@ -17,9 +18,9 @@
                 <img src="assets/logo.png" alt="CarePoint-Logo">
                 <span>CarePoint</span>
             </div>
-            <ul class="navbar_links">
+            <ul class="nav_links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="services.html" class="avtive">Services</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
                 <li><a href="doctors.html">Doctors</a></li>
                 <li><a href="booking.html">Booking</a></li>
             </ul>
@@ -30,5 +31,67 @@
         <h1>Our Services</h1>
         <p>Browse our range of medical services and find the right fit for you!</p>
     </Section>
+    <!-- FILTER BUTTONS — JS will use these to filter cards -->
+    <section class="services_section">
+        <div class="filter_buttons">
+            <button class="filter_btn active_filter" onclick="filterServices('all')">All</button>
+            <button class="filter_btn" onclick="filterServices('general')">General Practice</button>
+            <button class="filter_btn" onclick="filterServices('pediatrics')">Pediatrics</button>
+            <button class="filter_btn" onclick="filterServices('dermatology')">Dermatology</button>
+            <button class="filter_btn" onclick="filterServices('cardiology')">Cardiology</button>
+        </div>
+
+        <!-- service cards -->
+        <div class="services_grid">
+            <div class="service_card" data-category="general">
+                <h3>General Consulting for your everyday medical needs</h3>
+                <p>General consulation to rule out any </p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+            <div class="service_card" data-category="general">
+                <h3>Health Screening</h3>
+                <p>Blood tests, blood pressure checks, full body checkups and wellness screenings.</p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+            <div class="service_card" data-category="pediatrics">
+                <h3>Child Health Check</h3>
+                <p>Growth monitoring, vaccinations and developmental assessments for young adults and children.</p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+            <div class="service_card" data-category="pediatrics">
+                <h3>Infant Care</h3>
+                <p>Well deserved care for your infant.</p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+            <div class="service_card" data-category="dermatology">
+                <h3>Skin Consultation</h3>
+                <p>Diagnosis and treatment of skin conditions including eczema and acne and a plathera of skin related diseases.</p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+            <div class="service_card" data-category="dermatology">
+                <h3>Mole Screening</h3>
+                <p>Professional dermoscopic examination of moles and skin lesions.</p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+            <div class="service_card" data-category="cardiology">
+                <h3>Heart Health Check</h3>
+                <p>ECG, cholesterol testing and cardiovascular risk assessments.</p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+            <div class="service_card" data-category="cardiology">
+                <h3>Blood Pressure Management</h3>
+                <p>Ongoing monitoring and management of hypertension.</p>
+                <a href="booking.html" class="button_1">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <p>Contact us: support@carepoint.lk | (+94)775182593</p>
+        <a href="#">Privacy Policy</a>
+    </footer>
+
+    <script src="./js/doctors.js"></script>
 </body>
 </html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Doctors - CarePoint Medical</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/global.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="navbar_strip">
+            <div class="navbar_logo">
+                <img src="assets/logo.png" alt="CarePoint Logo">
+                <span>CarePoint</span>
+            </div>
+            <ul class="nav_links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctors.html" class="active">Doctors</a></li>
+                <li><a href="booking.html">Book Appointment</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page_header">
+        <h1>Our Doctors</h1>
+        <p>Meet our team of experienced and highly qualified medical professionals.</p>
+    </section>
+
+    <!-- DOCTORS SECTION — loaded from XML -->
+    <section class="doctors_section">
+        <div id="doctors_container">
+            <!-- Doctor cards will be injected here by doctors.js from XML -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Contact us: support@carepoint.lk | (+94)775182593</p>
+        <a href="#">Privacy Policy</a>
+    </footer>
+
+    <script src="./js/doctors.js"></script>
+</body>
+</html>
